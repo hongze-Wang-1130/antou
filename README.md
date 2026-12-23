@@ -132,7 +132,14 @@
 
 ## 安装
 
-适用于 **Windows 10 / 11（64 位）**。目前需要从源码打包：
+适用于 **Windows 10 / 11（64 位）**，不需要另外安装其他东西。
+
+**[⬇ 下载最新安装包](https://github.com/hongze-Wang-1130/antou/releases/latest)**：在 Releases 页面下载 `AnTou-Setup-<版本>.exe`，双击后一路下一步即可。
+
+安装包没有代码签名，Windows 可能会提示「已保护你的电脑」，点「更多信息」→「仍要运行」就行。
+
+<details>
+<summary>也可以从源码自己打包</summary>
 
 ```bash
 git clone https://github.com/hongze-Wang-1130/antou.git
@@ -141,7 +148,7 @@ npm install
 npm run dist        # 生成 dist/案头-安装包-<版本>.exe
 ```
 
-双击安装包后一路下一步即可。安装包没有代码签名，Windows 可能会提示「已保护你的电脑」，点「更多信息」→「仍要运行」就行。
+</details>
 
 第一次打开时选一个**归档目录**。如果已经有按专业分好的订单文件夹，直接选那一层：旧订单可以一键登记，文件不会被移动或改名。详细用法见 [使用说明](使用说明.md)。
 
