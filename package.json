@@ -1,0 +1,98 @@
+{
+  "name": "orderdesk",
+  "productName": "案头",
+  "version": "1.0.17",
+  "description": "案头：订单登记、进度统计与文件自动归档",
+  "author": "案头",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hongze-Wang-1130/antou.git"
+  },
+  "private": true,
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "server": "node server/cli.js",
+    "test": "node test/electron-node.js",
+    "dist": "electron-builder --win nsis --x64",
+    "test:desktop": "node test/desktop.js",
+    "icons": "electron build/make-icons.js"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0",
+    "htm": "3.1.1",
+    "preact": "10.29.8"
+  },
+  "build": {
+    "appId": "cn.antou.desk",
+    "productName": "案头",
+    "executableName": "AnTou",
+    "copyright": "案头",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "desktop/**/*",
+      "server/http.js",
+      "server/store.js",
+      "server/history.js",
+      "server/xlsx.js",
+      "ui/**/*",
+      "package.json",
+      "!**/node_modules/koffi/{doc,vendor,lib}/**",
+      "!**/node_modules/koffi/**/*.{cc,hh,h,inc,S,asm,md,txt.in,ts,cpp,def,lib}",
+      "!**/node_modules/@koromix/**/*.lib"
+    ],
+    "asar": true,
+    "electronLanguages": [
+      "zh-CN",
+      "en-US"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "案头",
+      "installerLanguages": [
+        "zh_CN"
+      ],
+      "language": "2052",
+      "artifactName": "案头-安装包-${version}.${ext}",
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "uninstallDisplayName": "案头"
+    },
+    "publish": null,
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "onlyLoadAppFromAsar": true
+    },
+    "asarUnpack": [
+      "**/*.node"
+    ]
+  },
+  "dependencies": {
+    "koffi": "3.5.0"
+  }
+}

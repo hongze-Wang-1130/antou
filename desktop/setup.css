@@ -1,0 +1,5 @@
+body { app-region: drag; } form, .first form * { app-region: no-drag; }
+.login.first form { width: min(520px, calc(100vw - 48px)); gap: 18px; padding: 34px 36px 26px; }
+.hello { display: flex; align-items: center; gap: 18px; } .hello h1 { font-size: 26px; letter-spacing: .12em; } .hello p { margin-top: 2px; }
+.path { flex: 1; min-width: 0; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-block: 0; line-height: 32px; user-select: text; }
+.notice { padding: 10px 14px; border-radius: 8px; background: var(--hover); line-height: 1.6; } .warn { color: var(--c-amber); }

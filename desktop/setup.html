@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN" class="desk">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>案头</title>
+<link rel="stylesheet" href="../ui/style.css">
+<link rel="stylesheet" href="setup.css">
+<script src="../ui/theme.js"></script>
+</head>
+<body>
+<div class="login first"><form id="f">
+  <div class="hello"><img src="../ui/icon.svg" alt="" width="64" height="64"><div><h1>案头</h1><p class="sub">订单登记和文件归档，一次做完</p></div></div>
+  <p id="problem" class="notice" hidden></p>
+  <div class="field"><span>订单和文件放在哪里</span>
+    <div class="row"><output id="root" class="in path"></output><button type="button" class="btn" id="pick">选择文件夹</button></div>
+    <p id="note" class="dim small"></p><p id="warn" class="warn small" hidden></p></div>
+  <label class="field"><span>怎么称呼你</span><input class="in" id="name" maxlength="20" placeholder="记在操作记录里，可以不填"></label>
+  <label class="tick"><input type="checkbox" id="auto">开机自动在后台启动</label>
+  <p id="err" class="danger small" role="alert" hidden></p>
+  <div class="row"><button class="btn main grow" id="go">开始使用</button><button type="button" class="btn" id="back" hidden>返回</button></div>
+  <p class="dim small">数据都存在这台电脑上，不联网，不上传。</p>
+</form></div>
+<script src="setup.js"></script>
+</body>
+</html>

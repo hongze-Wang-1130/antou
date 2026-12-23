@@ -1,0 +1,13 @@
+# 依赖和打包产物
+node_modules/
+dist/
+*.log
+
+# 订单数据和本机配置，永远不进仓库
+*.db
+*.db-wal
+*.db-shm
+_系统数据/
+_回收站/
+.env
+.claude/
